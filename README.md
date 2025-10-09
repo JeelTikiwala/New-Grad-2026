@@ -1,12 +1,21 @@
-# 🎓 New Grad 2026 Canadian Roles
+# 🎓 New Grad 2026 Canadian Roles  
 
-A curated list of New Grad 2026 roles in Canada.
+A **curated, community-maintained list** of **New Grad 2026** opportunities in **Canada** 🇨🇦 — across Software Engineering, Data, AI, Cloud, and more.  
+Updated regularly to help students, interns, and grads discover open roles faster.
+
+---
+
+## 🧭 Overview
+This repository tracks verified graduate and early-career roles from top companies hiring across Canada for **2026 start dates**.  
+It’s built by students — for students — to make job hunting easier, transparent, and collaborative.
+
+> 💡 **Tip:** Star ⭐ this repo to stay notified of new roles as they’re added!
 
 ---
 
 ## 📌 Job Applications
 
-| Company | Role | Location | Application/Link | Status |
+| 🏢 Company | 💼 Role | 📍 Location | 🔗 Application / Link | 📊 Status |
 | --- | --- | --- | :---: | :---: |
 | **Manulife** | Graduate Recruitment Opportunities (Technology) – Waterloo | Waterloo, Canada | <a href="https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_AdminJobs/job/Waterloo-Ontario/Graduate-Recruitment-Opportunities--GRO----Technology--Waterloo-_JR25071403"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Open |
 | **Manulife** | Graduate Recruitment Opportunities (Technology) – Toronto | Toronto, Canada | <a href="https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_AdminJobs/job/Toronto-Ontario/Graduate-Recruitment-Opportunities--GRO----Technology--Toronto-_JR25071402"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Open |
@@ -78,3 +87,20 @@ A curated list of New Grad 2026 roles in Canada.
 | **General Motors** | Software Developer – Virtualization and SIL Integration – Early Career | Markham, Canada | <a href="https://generalmotors.wd5.myworkdayjobs.com/en-GB/Careers_GM/job/Markham-Ontario-Canada/Software-Developer---Virtualization-and-SIL-Integration---Early-Career_JR-202518919?Location_Country=a30a87ed25634629aa6c3958aa2b91ea"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Open |
 | **Doordash** | Software Engineer I, Entry-Level | Canada | <a href="https://job-boards.greenhouse.io/doordashcanada/jobs/7264351?gh_src=j9fnt9la1us"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Open |
 | **General Motors** | Software Developer - Early Career | Markham, Canada | <a href="https://generalmotors.wd5.myworkdayjobs.com/en-GB/Careers_GM/job/Markham-Ontario-Canada/Software-Developer---Early-Career_JR-202518755?locations=d5cdc59b5cbe017126a2c802b71f490b"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Open |
+
+
+> ✨ Want to contribute? Add your role by editing the Markdown table below and submitting a pull request!
+
+---
+
+## 🧩 Contributing
+We welcome your help! 🙌  
+If you find a new grad opening that isn’t listed here:
+
+1. **Fork** this repo  
+2. **Add** the role in the same Markdown table format  
+3. **Commit + open a pull request**
+
+Use this template for your entry:
+```markdown
+| **Company** | Role | Location | [Apply Here](link) | 🟢 Open |
