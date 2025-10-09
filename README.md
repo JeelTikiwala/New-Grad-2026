@@ -1,7 +1,7 @@
 # 🎓 New Grad 2026 Canadian Roles  
 
 A **curated, community-maintained list** of **New Grad 2026** opportunities in **Canada** 🇨🇦 — across Software Engineering, Data, AI, Cloud, and more.  
-Updated regularly to help students, interns, and grads discover open roles faster.
+Updated regularly to help students and grads discover open roles faster.
 
 ---
 
