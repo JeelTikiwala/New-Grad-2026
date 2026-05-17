@@ -11,6 +11,11 @@ It’s built by students — for students — to make job hunting easier, transp
 
 > 💡 **Tip:** Star ⭐ this repo to stay notified of new roles as they’re added!
 
+
+## 🔎 Related Canadian job search resources
+
+- [Hanzilla Jobs](https://jobs.hanzilla.co/new-grad/) — free, no-login, daily-updated Canadian student and recent-grad job board covering new-grad, junior, internship and co-op roles across tech, finance, engineering, business, sciences and more.
+
 ---
 
 ## 📌 Job Applications
